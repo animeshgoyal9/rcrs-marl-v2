@@ -1,0 +1,9 @@
+# Training loop configuration.
+seed: 0
+n_envs: 8
+rollout_len: 128        # env steps per rollout per env
+total_steps: 300000     # total env steps (across all envs)
+log_interval: 5         # log every N updates
+checkpoint_interval: 20 # save every N updates
+eval_interval: 0        # 0 = no mid-training eval (use evaluate.py)
+device: cpu

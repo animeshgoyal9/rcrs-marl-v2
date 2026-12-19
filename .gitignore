@@ -1,0 +1,16 @@
+# Virtualenv (1GB+, recreated via requirements.txt)
+.venv/
+
+# Training runs: checkpoints, tensorboard logs, eval outputs, rendered GIFs
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
